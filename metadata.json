@@ -1,0 +1,6 @@
+{
+  "name": "Dich phu de Lao Ho Ly",
+  "description": "Trình duyệt và biên tập phụ đề tiếng Việt chuyên nghiệp cho bộ phim Lão Hồ Ly (Old Fox 2023)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
